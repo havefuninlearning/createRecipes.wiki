@@ -1,0 +1,1 @@
+Angularjs is a javascript framework to build Single page applications. The framework helps achieve isolation between view and data.
